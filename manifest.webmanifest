@@ -1,6 +1,6 @@
 {
-  "name": "Mochi",
-  "short_name": "Mochi",
+  "name": "Mochi Aprende",
+  "short_name": "Mochi Aprende",
   "description": "Juegos para aprender y repasar con Mochi",
   "lang": "es",
   "start_url": "./",
